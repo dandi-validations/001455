@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 23730
+By severity:
+  ERROR: 4590
+  WARNING: 17612
+  INFO: 1528
+By validator:
+  nwbinspector: 17612
+  pynwb: 4590
+  dandi: 1528
+By standard:
+  N/A: 17612
+  NWB: 4590
+  DANDI-LAYOUT: 1528
